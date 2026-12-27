@@ -1,0 +1,66 @@
+import type { Food } from "../types/food";
+
+const foodItems: Food[] = [
+  {
+    id: 1,
+    name: "Masala Omelette",
+    description: "Spicy Indian-style omelette",
+    rating: 4.5,
+    category: "Breakfast",
+    price: 40,
+    isAvailable: true,
+    image: "Omelette",
+  },
+  {
+    id: 2,
+    name: "Idli Sambar",
+    description: "Soft idlis with sambar and chutney",
+    rating: 4.7,
+    category: "Breakfast",
+    price: 35,
+    isAvailable: false,
+    image: "Idli",
+  },
+  {
+    id: 3,
+    name: "Chicken Biryani",
+    description: "Aromatic chicken biryani",
+    rating: 4.8,
+    category: "Lunch",
+    price: 130,
+    isAvailable: true,
+    image: "Chicken",
+  },
+  {
+    id: 4,
+    name: "Paneer Butter Masala",
+    description: "Creamy paneer curry",
+    rating: 4.6,
+    category: "Lunch",
+    price: 110,
+    isAvailable: true,
+    image: "Paneer",
+  },
+  {
+    id: 5,
+    name: "Samosa",
+    description: "Crispy potato-filled snack",
+    rating: 4.4,
+    category: "Snacks",
+    price: 20,
+    isAvailable: true,
+    image: "Samosa",
+  },
+  {
+    id: 6,
+    name: "Mango Juice",
+    description: "Refreshing mango juice",
+    rating: 4.5,
+    category: "Beverages",
+    price: 45,
+    isAvailable: true,
+    image: "Juice",
+  },
+];
+
+export default foodItems;
